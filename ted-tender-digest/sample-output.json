@@ -1,0 +1,260 @@
+[
+ {
+  "id": "902800-2026",
+  "title": "Projektcontrolling",
+  "titleLanguage": "eng",
+  "originalTitle": "Projektcontrolling",
+  "buyer": {
+   "name": "Universit\u00e4tsklinikum Essen Anstalt des \u00f6ffentlichen Rechts",
+   "country": "DE",
+   "city": "Essen"
+  },
+  "cpv": {
+   "main": "72000000",
+   "all": [
+    "72000000"
+   ],
+   "division": {
+    "code": "72",
+    "label": "IT services: consulting, software development, Internet and support"
+   }
+  },
+  "noticeType": "cn-standard",
+  "procedureType": "open",
+  "contractNature": "services",
+  "value": null,
+  "deadline": "2027-01-22",
+  "publicationDate": "2026-12-24",
+  "placeOfPerformance": [
+   "DE"
+  ],
+  "lots": [
+   {
+    "id": "LOT-0000",
+    "title": "Projektcontrolling",
+    "value": null,
+    "deadline": "2027-01-22"
+   }
+  ],
+  "description": "Das Universit\u00e4tsklinikum Essen (UKE) beabsichtigt im Rahmen einer strategischen Gesamtentwicklung Beratungsleistungen im Bereich Projektcontrolling zu vergeben.",
+  "links": {
+   "html": "https://ted.europa.eu/en/notice/-/detail/902800-2026",
+   "pdf": "https://ted.europa.eu/en/notice/902800-2026/pdf",
+   "xml": "https://ted.europa.eu/en/notice/902800-2026/xml"
+  },
+  "summary": "Open procedure for services by Universit\u00e4tsklinikum Essen Anstalt des \u00f6ffentlichen Rechts (Essen, Germany): Projektcontrolling. Sector: IT services: consulting, software development, Internet and support (CPV 72000000). Deadline for tenders: 2027-01-22.",
+  "summarySource": "deterministic",
+  "isNew": true,
+  "fetchedAt": "2026-12-25T09:32:45.558Z"
+ },
+ {
+  "id": "902855-2026",
+  "title": "Migration und Betrieb einer ERP- und Billingplattform in der Energiewirtschaft",
+  "titleLanguage": "eng",
+  "originalTitle": "Migration und Betrieb einer ERP- und Billingplattform in der Energiewirtschaft",
+  "buyer": {
+   "name": "Stadtwerke Kleve GmbH",
+   "country": "DE",
+   "city": "Kleve"
+  },
+  "cpv": {
+   "main": "72260000",
+   "all": [
+    "72260000",
+    "72416000",
+    "48451000",
+    "48444100"
+   ],
+   "division": {
+    "code": "72",
+    "label": "IT services: consulting, software development, Internet and support"
+   }
+  },
+  "noticeType": "cn-standard",
+  "procedureType": "neg-w-call",
+  "contractNature": "services",
+  "value": null,
+  "deadline": null,
+  "publicationDate": "2026-12-24",
+  "placeOfPerformance": [
+   "DE"
+  ],
+  "lots": [
+   {
+    "id": "LOT-0001",
+    "title": "Migration und Betrieb einer ERP- und Billingplattform in der Energiewirtschaft",
+    "value": null,
+    "deadline": null
+   }
+  ],
+  "description": "Die Stadtwerke Goch GmbH und die Stadtwerke Kleve GmbH sind benachbarte regionale Energie- und Wasserversorger am Unteren Niederrhein mit kommunaler Beteiligungsstruktur. Den zunehmenden Herausforderungen in der Energie- und Versorgungsbranche begegnen die beiden Auftraggeber unter anderem mit einer verst\u00e4rkten Zusammenarbeit und der Nutzung gemeinsamer Synergien. Die Stadtwerke Kleve GmbH und die Stadtwerke Goch GmbH beabsichtigen daher, gemeinsam eine neue ERP- und Billingplattform f\u00fcr die Energiewirtschaft einzuf\u00fchren. Ziel des Vorhabens ist die Abl\u00f6sung des bestehenden Systems durch eine zukunftsf\u00e4hige, integrierte Softwarel\u00f6sung, die die Gesch\u00e4ftsprozesse beider Stadtwerke unterst\u00fctzt sowie die Anbindung der auf Seiten der Auftraggeber weiterhin betriebenen Um- und Drittsysteme und den anschlie\u00dfenden Betrieb der Ziel-IT-L\u00f6sung im SaaS-Modell. Die Plattform soll die wesentlichen energiewirtschaftlichen Sparten und Marktrollen ganzheitlich abbilden. Hierzu geh\u00f6ren insbesondere di...",
+  "links": {
+   "html": "https://ted.europa.eu/en/notice/-/detail/902855-2026",
+   "pdf": "https://ted.europa.eu/en/notice/902855-2026/pdf",
+   "xml": "https://ted.europa.eu/en/notice/902855-2026/xml"
+  },
+  "summary": "Negotiated procedure with call for services by Stadtwerke Kleve GmbH (Kleve, Germany): Migration und Betrieb einer ERP- und Billingplattform in der Energiewirtschaft. Sector: IT services: consulting, software development, Internet and support (CPV 72260000).",
+  "summarySource": "deterministic",
+  "isNew": true,
+  "fetchedAt": "2026-12-25T09:32:45.558Z"
+ },
+ {
+  "id": "902451-2026",
+  "title": "Brainergy Park Energie GmbH wg. Beschaffung, Implementierung und Inbetriebnahme einer modularen Datenplattform f\u00fcr Energiedaten im Forschungsprojekt BrainCloud",
+  "titleLanguage": "eng",
+  "originalTitle": "Brainergy Park Energie GmbH wg. Beschaffung, Implementierung und Inbetriebnahme einer modularen Datenplattform f\u00fcr Energiedaten im Forschungsprojekt BrainCloud",
+  "buyer": {
+   "name": "Brainergy Park Energie GmbH",
+   "country": "DE",
+   "city": "J\u00fclich"
+  },
+  "cpv": {
+   "main": "72000000",
+   "all": [
+    "72000000",
+    "48151000"
+   ],
+   "division": {
+    "code": "72",
+    "label": "IT services: consulting, software development, Internet and support"
+   }
+  },
+  "noticeType": "cn-standard",
+  "procedureType": "neg-w-call",
+  "contractNature": "services",
+  "value": null,
+  "deadline": null,
+  "publicationDate": "2026-12-24",
+  "placeOfPerformance": [
+   "DE"
+  ],
+  "lots": [
+   {
+    "id": "LOT-0001",
+    "title": "Brainergy Park Energie GmbH wg. Beschaffung, Implementierung und Inbetriebnahme einer modularen Datenplattform f\u00fcr Energiedaten im Forschungsprojekt BrainCloud",
+    "value": null,
+    "deadline": null
+   }
+  ],
+  "description": "Auf dem Areal der ehemaligen Sendeanlage am Stadtrand von J\u00fclich und in unmittelbarer N\u00e4he zum Campus der FH Aachen entsteht derzeit ein Wissenschaftspark und innovatives Gewerbegebiet mit rd. 52 ha Fl\u00e4che (im Folgenden: \u201eBrainergy Park J\u00fclich\u201c). Das Forschungsprojekt BrainCloud verfolgt das Ziel, im Brainergy Park J\u00fclich eine modulare, erweiterbare und datenschutzkonforme Plattform f\u00fcr Energiedaten aufzubauen. Die Plattform soll Betriebs-, Mess-, Analyse- und Kontextdaten systematisch erfassen, \u00fcbertragen, speichern, aufbereiten, analysieren und f\u00fcr unterschiedliche berechtigte Nutzergruppen nutzbar machen. Die Plattform ist zugleich Bestandteil des realen Betriebs des Energiesystems im Brainergy Park J\u00fclich und soll dem Auftraggeber \u00fcber die Projektlaufzeit hinaus einen stabilen, sicheren und wirtschaftlichen Betrieb des Energiesystems erm\u00f6glichen. Der Brainergy Park J\u00fclich ist ein wachsender Gewerbe- und Industriepark mit einem sektorengekoppelten Energiesystem. In der Aufwuchsph...",
+  "links": {
+   "html": "https://ted.europa.eu/en/notice/-/detail/902451-2026",
+   "pdf": "https://ted.europa.eu/en/notice/902451-2026/pdf",
+   "xml": "https://ted.europa.eu/en/notice/902451-2026/xml"
+  },
+  "summary": "Negotiated procedure with call for services by Brainergy Park Energie GmbH (J\u00fclich, Germany): Brainergy Park Energie GmbH wg. Beschaffung, Implementierung und Inbetriebnahme einer modularen Datenplattform f\u00fcr Energiedaten im Forschungsprojekt BrainCloud. Sector: IT services: consulting, software development, Internet and support (CPV 72000000).",
+  "summarySource": "deterministic",
+  "isNew": true,
+  "fetchedAt": "2026-12-25T09:32:45.558Z"
+ },
+ {
+  "id": "899965-2026",
+  "title": "Durchf\u00fchrung und Auswertung von Verkehrserhebungen im SPNV (S-Bahn und Regionalzugverkehr) des Verkehrs- und Tarifverbunds Stuttgart GmbH im Jahr 2027/2028",
+  "titleLanguage": "eng",
+  "originalTitle": "Durchf\u00fchrung und Auswertung von Verkehrserhebungen im SPNV (S-Bahn und Regionalzugverkehr) des Verkehrs- und Tarifverbunds Stuttgart GmbH im Jahr 2027/2028",
+  "buyer": {
+   "name": "Verkehrs- und Tarifverbund Stuttgart GmbH",
+   "country": "DE",
+   "city": "Stuttgart"
+  },
+  "cpv": {
+   "main": "79330000",
+   "all": [
+    "79330000",
+    "72314000",
+    "72312100"
+   ],
+   "division": {
+    "code": "79",
+    "label": "Business services: law, marketing, consulting, recruitment, printing and security"
+   }
+  },
+  "noticeType": "cn-standard",
+  "procedureType": "open",
+  "contractNature": "services",
+  "value": null,
+  "deadline": "2027-01-29",
+  "publicationDate": "2026-12-24",
+  "placeOfPerformance": [
+   "DE"
+  ],
+  "lots": [
+   {
+    "id": "LOT-0001",
+    "title": "Befragung an Schultagen",
+    "value": null,
+    "deadline": "2027-01-29"
+   },
+   {
+    "id": "LOT-0002",
+    "title": "Befragung an Ferientagen, Samstagen, sowie Feier- und Sonntagen",
+    "value": null,
+    "deadline": "2027-01-29"
+   }
+  ],
+  "description": "Gegenstand der zu vergebenden Erhebungsleistungen ist die Erfassung der qualitativen Nachfragestruktur und Ticketnutzung im SPNV des VVS sowie auf der sog. G\u00e4ubahn und die in den VVS-Tarif integrierten IC-Fernverkehrsz\u00fcge im Jahr 2027/28. Die Erhebung umfasst Fahrgastbefragungen auf den festgelegten S-Bahn-, Regionalverkehrs-, und IC-Fernverkehrslinien. Die quantitative Verkehrsnachfrage wird grunds\u00e4tzlich aus geeigneten und vom Auftraggeber freigegebenen AFZ-Daten oder DB.RES-Daten abgeleitet. Die zu beauftragenden Leistungen reichen von der Erhebungs- und Stichprobenplanung \u00fcber die Organisation und Durchf\u00fchrung der Feldarbeit, die laufende Qualit\u00e4tssicherung und das Erhebungsmonitoring bis zur Datenaufbereitung, Datenpr\u00fcfung, ggf. erforderlichen Datenkorrektur und Hochrechnung der Erhebungsergebnisse. Die vom Auftraggeber bzw. den Verkehrsunternehmen bereitgestellten Z\u00e4hldaten (AFZS oder DB.RES) sind als quantitative Bezugsgr\u00f6\u00dfe aufzubereiten, auf Eignung f\u00fcr die Hochrechnung zu ...",
+  "links": {
+   "html": "https://ted.europa.eu/en/notice/-/detail/899965-2026",
+   "pdf": "https://ted.europa.eu/en/notice/899965-2026/pdf",
+   "xml": "https://ted.europa.eu/en/notice/899965-2026/xml"
+  },
+  "summary": "Open procedure for services by Verkehrs- und Tarifverbund Stuttgart GmbH (Stuttgart, Germany): Durchf\u00fchrung und Auswertung von Verkehrserhebungen im SPNV (S-Bahn und Regionalzugverkehr) des Verkehrs- und Tarifverbunds Stuttgart GmbH im Jahr 2027/2028. Sector: Business services: law, marketing, consulting, recruitment, printing and security (CPV 79330000). 2 lots. Deadline for tenders: 2027-01-29.",
+  "summarySource": "deterministic",
+  "isNew": true,
+  "fetchedAt": "2026-12-25T09:32:45.558Z"
+ },
+ {
+  "id": "901984-2026",
+  "title": "Procedura aperta per l'affidamento del servizio di gestione digitale delle collezioni dei Musei del Comune di Udine (Museo Friulano di Storia Naturale e Civici Musei).",
+  "titleLanguage": "eng",
+  "originalTitle": "Procedura aperta per l'affidamento del servizio di gestione digitale delle collezioni dei Musei del Comune di Udine (Museo Friulano di Storia Naturale e Civici Musei).",
+  "buyer": {
+   "name": "Comune di Udine",
+   "country": "IT",
+   "city": "Udine"
+  },
+  "cpv": {
+   "main": "72512000",
+   "all": [
+    "72512000"
+   ],
+   "division": {
+    "code": "72",
+    "label": "IT services: consulting, software development, Internet and support"
+   }
+  },
+  "noticeType": "cn-standard",
+  "procedureType": "open",
+  "contractNature": "services",
+  "value": {
+   "amount": 427505,
+   "currency": "EUR"
+  },
+  "deadline": "2027-02-16",
+  "publicationDate": "2026-12-24",
+  "placeOfPerformance": [
+   "IT"
+  ],
+  "lots": [
+   {
+    "id": "LOT-0001",
+    "title": "Procedura aperta per l'affidamento del servizio di gestione digitale delle collezioni dei Musei del Comune di Udine (Museo Friulano di Storia Naturale e Civici Musei).",
+    "value": {
+     "amount": 427505,
+     "currency": "EUR"
+    },
+    "deadline": "2027-02-16"
+   }
+  ],
+  "description": "Procedura aperta per l'affidamento del servizio di gestione digitale delle collezioni dei Musei del Comune di Udine (Museo Friulano di Storia Naturale e Civici Musei).",
+  "links": {
+   "html": "https://ted.europa.eu/en/notice/-/detail/901984-2026",
+   "pdf": "https://ted.europa.eu/en/notice/901984-2026/pdf",
+   "xml": "https://ted.europa.eu/en/notice/901984-2026/xml"
+  },
+  "summary": "Open procedure for services by Comune di Udine (Udine, Italy): Procedura aperta per l'affidamento del servizio di gestione digitale delle collezioni dei Musei del Comune di Udine (Museo Friulano di Storia Naturale e Civici Musei).. Sector: IT services: consulting, software development, Internet and support (CPV 72512000). Estimated value EUR 427,505. Deadline for tenders: 2027-02-16.",
+  "summarySource": "deterministic",
+  "isNew": true,
+  "fetchedAt": "2026-12-25T09:32:45.558Z"
+ }
+]

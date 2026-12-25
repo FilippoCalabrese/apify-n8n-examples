@@ -1,0 +1,130 @@
+{
+  "name": "EU tender digest by email (TED Tender Monitor on Apify)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "a1",
+      "name": "Every weekday at 8:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/filippocalabrese~ted-tender-monitor/run-sync-get-dataset-items?timeout=240",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  countries: [\"IT\", \"DE\"],\n  cpvCodes: [\"72000000\"],\n  keywords: [],\n  publishedSinceDays: 3,\n  noticeKind: \"competition\",\n  onlyNew: true,\n  stateKey: \"n8n-it-de-it-services\",\n  maxItems: 50,\n  language: \"en\"\n}) }}",
+        "options": {
+          "timeout": 280000
+        }
+      },
+      "id": "a2",
+      "name": "Run TED Tender Monitor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "",
+          "name": "Apify API token (Authorization: Bearer)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Builds one email from all tenders returned by the actor\nconst tenders = $input.all().map(i => i.json).filter(t => t && t.id);\nif (tenders.length === 0) return [];\nconst esc = s => String(s ?? '').replace(/[&<>\"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]));\nconst money = v => v && v.amount ? `${Math.round(v.amount).toLocaleString('en-US')} ${v.currency || ''}`.trim() : 'not disclosed';\ntenders.sort((a, b) => String(a.deadline || '9999').localeCompare(String(b.deadline || '9999')));\nconst rows = tenders.map(t => `<tr>\n<td><a href=\"${esc(t.links?.html)}\">${esc(t.title)}</a><br><small>${esc(t.buyer?.name)}, ${esc(t.buyer?.city)} (${esc(t.buyer?.country)})</small></td>\n<td>${esc(t.cpv?.main)}</td><td>${esc(money(t.value))}</td><td>${esc(t.deadline || 'n/a')}</td></tr>`).join('\\n');\nconst html = `<p>${tenders.length} new EU tenders match your search.</p>\n<table border=\"1\" cellpadding=\"6\" cellspacing=\"0\">\n<tr><th>Tender and buyer</th><th>CPV</th><th>Estimated value</th><th>Deadline</th></tr>\n${rows}\n</table>\n<p><small>Source: TED (Tenders Electronic Daily), via the TED Tender Monitor actor on Apify.</small></p>`;\nreturn [{ json: { subject: `${tenders.length} new EU tenders (TED)`, html, count: tenders.length } }];\n"
+      },
+      "id": "a3",
+      "name": "Build digest",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tenders@example.com",
+        "toEmail": "you@example.com",
+        "subject": "={{ $json.subject }}",
+        "emailFormat": "html",
+        "html": "={{ $json.html }}",
+        "options": {}
+      },
+      "id": "a4",
+      "name": "Send email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        720,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Every weekday at 8:00": {
+      "main": [
+        [
+          {
+            "node": "Run TED Tender Monitor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run TED Tender Monitor": {
+      "main": [
+        [
+          {
+            "node": "Build digest",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build digest": {
+      "main": [
+        [
+          {
+            "node": "Send email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}
